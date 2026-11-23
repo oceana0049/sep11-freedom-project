@@ -60,3 +60,34 @@ add([
 setGravity(1600)
 
 * Now, we have a bean that falls and hits a floor, and can jump.
+
+### 11/22/26:
+* switched to coding from payground to actual IDE and finished the tutorial.
+I did not do much code, I simply coded a circle that can move. but this will be a useful foundation for my actual project.
+
+* SETTING UP & CREATING CIRCLE
+const SPEED = 300;
+
+kaplay();
+canvas.focus();
+const player = add([
+  circle(32),
+  pos(center()),
+  anchor("center"),
+  color(0, 150, 255),
+]);
+
+* MAKING CIRCLE MOVE
+onKeyDown("left", () => {
+  player.move(-SPEED, 0);
+});
+onKeyDown("right", () => {
+  player.move(SPEED, 0);
+});
+onKeyDown("up", () => {
+  player.move(0, -SPEED);
+});
+onKeyDown("down", () => {
+  player.move(0, SPEED);
+});
+
