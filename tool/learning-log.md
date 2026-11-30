@@ -90,4 +90,17 @@ onKeyDown("up", () => {
 onKeyDown("down", () => {
   player.move(0, SPEED);
 });
-
+### 11/29/26:
+* In this learning log, I learned how to make objects dissapear on collision which will be helpful for the peppermints collection in my freedom project. I changed the player to a rectangle, and made a destructible yellow circle that dissappears upon collision with the player.
+* MAKING THE CIRCLE
+add([
+circle(20),
+pos(200, 100),
+color(255, 255, 0),
+area(),
+"circle",
+]);
+* MAKING THE CIRCLE DISSAPPEAR UPON COLLISION
+player.onCollide("circle", (c) => {
+  destroy(c);
+});
