@@ -8,6 +8,7 @@ const player = add([
   anchor("center"),
   color(0, 150, 255),
   area(),
+  body(),
 ]);
 
 onKeyDown("left", () => {
@@ -33,3 +34,53 @@ area(),
 player.onCollide("circle", (c) => {
   destroy(c);
 });
+
+const wall1 = add([
+  rect(40, 400),
+  pos(350, 0),
+  area(),
+  body({ isStatic: true }),
+  "wall1",
+]);
+const wall2 = add([
+  rect(400, 40),
+  pos(350, 0),
+  area(),
+  body({ isStatic: true }),
+  "wall2",
+]);
+const wall3 = add([
+  rect(400, 40),
+  pos(350, 400),
+  area(),
+  body({ isStatic: true }),
+  "wall3",
+]);
+const wall4 = add([
+  rect(40, 200),
+  pos(710, 0),
+  area(),
+  body({ isStatic: true }),
+  "wall4",
+]);
+const wall5 = add([
+  rect(200, 40),
+  pos(710, 400),
+  area(),
+  body({ isStatic: true }),
+  "wall5",
+]);
+const wall6 = add([
+  rect(40, 200),
+  pos(900, 240),
+  area(),
+  body({ isStatic: true }),
+  "wall6",
+]);
+const wall7 = add([
+  rect(200, 40),
+  pos(200, 400),
+  area(),
+  body({ isStatic: true }),
+  "wall7",
+]);
