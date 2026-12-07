@@ -105,3 +105,21 @@ player.onCollide("circle", (c) => {
   destroy(c);
 });
 ### 12/06/26
+* I added a body to my player square, and added a wall maze to make it trickier to get to the coin. Here is my code changes
+* ADDING A BODY:
+const player = add([
+  rect(50, 50),
+  pos(center()),
+  anchor("center"),
+  color(0, 150, 255),
+  area(),
+  body(),
+]);
+* A WALL FOR EXAMPLE
+const wall1 = add([
+  rect(40, 400),
+  pos(350, 0),
+  area(),
+  body({ isStatic: true }),
+  "wall1",
+]);
